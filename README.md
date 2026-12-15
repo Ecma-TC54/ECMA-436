@@ -1,4 +1,4 @@
-# ECMA-xxx-VERS (VERS Specification)
+# ECMA-436 (VERS Specification)
 
 This repository hosts the work-in-progress technical specification for **VERS**, which is being developed under Ecma International's **Technical Committee 54 (TC54)**.
 
@@ -13,7 +13,7 @@ The repository serves as the collaborative workspace for drafting, reviewing, an
 
 ### Important Note on Repository Name
 
-This repository is currently named `ECMA-xxx-VERS` as a placeholder. Upon ratification of the VERS specification as an Ecma International standard, the repository will be renamed to **`ECMA-xxx`**, where `xxx` represents the number assigned by Ecma to the standard.
+This repository is currently named `ECMA-xxx-VERS` as a placeholder. The VERS specification was ratified as ECMA-436 on December 8, 2026. This repository will be renamed to **`ECMA-436`** soon.
 
 ## Contributing
 
