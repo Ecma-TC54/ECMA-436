@@ -11,10 +11,6 @@ The repository serves as the collaborative workspace for drafting, reviewing, an
 - To provide a clear, authoritative reference for implementers, developers, and organisations adopting VERS.
 - To maintain transparency and encourage participation from all stakeholders.
 
-### Important Note on Repository Name
-
-This repository is currently named `ECMA-xxx-VERS` as a placeholder. The VERS specification was ratified as ECMA-436 on December 8, 2026. This repository will be renamed to **`ECMA-436`** soon.
-
 ## Contributing
 
 Contributions to this specification are managed by TC54. If you are part of the TC54 community or have been invited to collaborate, please follow the contribution guidelines outlined in this repository.
