@@ -11,9 +11,10 @@ The repository serves as the collaborative workspace for drafting, reviewing, an
 - To provide a clear, authoritative reference for implementers, developers, and organisations adopting VERS.
 - To maintain transparency and encourage participation from all stakeholders.
 
-### Important Note on Repository Name
+### Editions of this Standard
 
-This repository is currently named `ECMA-xxx-VERS` as a placeholder. The VERS specification was ratified as ECMA-436 on December 8, 2026. This repository will be renamed to **`ECMA-436`** soon.
+ECMA-436 1st Edition is the current PURL standard. The PDF version of ECMA-436 available from: https://ecma-international.org/publications-and-standards/standards/ecma-436/ .
+The online version of ECMA-436 is available from: https://ecma-tc54.github.io/ECMA-436/.
 
 ## Contributing
 
