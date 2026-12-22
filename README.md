@@ -13,8 +13,9 @@ The repository serves as the collaborative workspace for drafting, reviewing, an
 
 ### Editions of this Standard
 
-ECMA-436 1st Edition is the current PURL standard. The PDF version of ECMA-436 available from: https://ecma-international.org/publications-and-standards/standards/ecma-436/ .
-The online version of ECMA-436 is available from: https://ecma-tc54.github.io/ECMA-436/.
+ECMA-436 1st Edition is the current PURL standard. 
+- The PDF version of ECMA-436 is available from: https://ecma-international.org/publications-and-standards/standards/ecma-436/ .
+- The online version of ECMA-436 is available from: https://ecma-tc54.github.io/ECMA-436/.
 
 ## Contributing
 
